@@ -1,0 +1,8 @@
+# 构建产物
+dist/
+# 本地桌面应用（独立仓库）
+nai-studio/
+# 系统
+.DS_Store
+Thumbs.db
+.wrangler/
